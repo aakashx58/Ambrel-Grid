@@ -1,0 +1,6 @@
+{
+  "name": "Ambrel Grid",
+  "description": "Next-generation clean-energy grid platform for real-time storage, routing, and load balancing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
