@@ -4,6 +4,8 @@ A full-screen, scroll-driven WebGL2 landing page for **Ambrel Grid**, a clean-en
 
 The entire experience renders on a fixed stage (`#0e0904`) where thousands of glowing gold light fibres evolve continuously across 12 scroll-driven story beats—fanning, forming particle walls, splitting into a brush, twisting into a woven hourglass, collapsing into a Catmull-Rom satin tube, and opening into a radial iris from which the interactive product dashboard rises.
 
+<img width="2608" height="1496" alt="Macbook-Air-localhost (4)" src="https://github.com/user-attachments/assets/423b04f0-fa5e-47b7-9b2d-342f33b8c842" />
+
 ## Architecture & Key Features
 
 - **WebGL2 Fibre & Bloom Engine** (`src/engine/webglFibreEngine.ts`, `src/engine/shaders.ts`):
